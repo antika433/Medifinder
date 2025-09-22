@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doctor's Website</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <nav>
+        <label class="logo">LifeCare</label>
+        <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="doctors.html">Doctors</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <div class="main">
+        <div class="mainText">
+            <h1>The Hospital that <br /> Cares for You</h1>
+            <h3>Best Team</h3>
+            <a href="doctors.html"><button>Show Doctors</button></a>
+        </div>
+        <img
+            src="https://www.wockhardthospitals.com/wp-content/uploads/2023/06/doctor-main-mobile.svg"
+            alt="Hospital"
+        />
+    </div>
+
+    <!-- Doctor Section -->
+    <div id="doctor">
+        <div class="head">
+            <h1>Our Doctors</h1>
+        </div>
+        <div class="teams" id="doctorTeams">
+            <!-- Show only 3 doctors here -->
+            <div class="card">
+    <img src="images/doctor1.jpg" alt="Doctor"/>
+    <p>Dr. Chayan Bhowmik</p>
+    <p>MBBS, MD (Anaesthesiology)</p>
+    <p>Mobile : +91 8259061656</p>
+</div>
+
+<div class="card">
+    <img src="images/doctor2.jpg" alt="Doctor"/>
+    <p>Dr. Rajesh Kumar</p>
+    <p>MD, Cardiology</p>
+    <p>Mobile : +91 9876543210</p>
+</div>
+
+<div class="card">
+    <img src="images/doctor3.jpg" alt="Doctor"/>
+    <p>Dr. Anita Sharma</p>
+    <p>MBBS, Pediatrics</p>
+    <p>Mobile : +91 9123456789</p>
+</div>
+
+        </div>
+        <!-- Redirect to doctors.html -->
+        <a class="btn" href="doctors.html"><button id="doctorShowMoreBtn">Show More Doctors</button></a>
+    </div>
+
+<div id="about">
+    <h1  class="head aboutsection">About</h1>
+
+    <div class="about-container">
+        <!-- Left Photo -->
+        <div class="about-photo">
+            <img src="images/antika.jpg" alt="Antika Das">
+        </div>
+
+        <!-- Right Text -->
+        <div class="about-text">
+            <h2>Antika Das</h2>
+            <p><i>
+                I am passionate about helping people and creating meaningful impact 
+                through healthcare. My journey in this field is driven by compassion, 
+                dedication, and the desire to bring positive change to people's lives.
+            </i></p>
+        </div>
+    </div>
+</div>
+
+
+   <div id="contact">
+    <div class="head">
+        <h1>Contact Us</h1>
+    </div>
+    <div class="contact">
+        <p class="contact-email">
+            Email: das.antika2002@gmail.com
+        </p>
+
+        <!-- Gmail Send Button -->
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=das.antika2002@gmail.com" target="_blank">
+            <button class="send-btn">Send Email</button>
+        </a>
+    </div>
+</div>
+
+
+
+    <!-- Footer -->
+    <div class="footer">
+        <div class="text">
+            <h3>About Us</h3>
+            <p>24/7 Availability</p>
+            <p>Top Doctors</p>
+            <p>Best Care</p>
+            <p>Trusted by Patients</p>
+        </div>
+        <div class="text">
+            <h3>Specialities</h3>
+            <p>Knee Surgery</p>
+            <p>Spine Surgery</p>
+            <p>Pediatrics</p>
+            <p>Cardiology</p>
+        </div>
+        <div class="text">
+            <h3>Quick Links</h3>
+            <p>About Doctors</p>
+            <p>Specialities</p>
+            <p>Therapies</p>
+            <p>Contact Us</p>
+        </div>
+        <div class="text">
+            <h3>Business Hours</h3>
+            <p>Sun: 10AM - 5PM</p>
+            <p>Mon - Fri: 9AM - 9PM</p>
+            <p>Sat: 10AM - 5PM</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

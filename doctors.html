@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Doctors - LifeCare</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <label class="logo">LifeCare</label>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="doctors.html" class="active">Doctors</a></li>
+      <li><a href="index.html/about">About</a></li>
+      <li><a href="index.html/contact">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <div class="head">
+    <h1>Meet Our Doctors</h1>
+  </div>
+
+  <!-- Doctors container -->
+  <div class="teams" id="doctorTeams"></div>
+
+  <script>
+    // Fetch doctors from JSON
+    fetch("doctors.json")
+      .then(res => res.json())
+      .then(doctors => {
+        let container = document.getElementById("doctorTeams");
+
+        doctors.forEach(doc => {
+          let card = document.createElement("div");
+          card.className = "card";
+          card.innerHTML = `
+            <img src="${doc.image}" alt="${doc.name}" />
+            <p><strong>${doc.name}</strong></p>
+            <p>${doc.degree}</p>
+            <p>${doc.specialization}</p>
+            <p>📞 ${doc.phone}</p>
+          `;
+          container.appendChild(card);
+        });
+      })
+      .catch(err => console.error("Error loading doctors:", err));
+  </script>
+</body>
+</html>

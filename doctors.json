@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Dr. Rakesh Sharma",
+    "degree": "MBBS, MD (Cardiology)",
+    "specialization": "Cardiologist",
+    "phone": "+91 9876543210",
+    "image": "images/doctors/1.jpg"
+  },
+  {
+    "name": "Dr. Priya Menon",
+    "degree": "MBBS, MS (Orthopedics)",
+    "specialization": "Orthopedic Surgeon",
+    "phone": "+91 9988776655",
+    "image": "images/doctors/122.webp"
+  },
+  {
+    "name": "Dr. Ankit Verma",
+    "degree": "MBBS, MD (Dermatology)",
+    "specialization": "Dermatologist",
+    "phone": "+91 9123456789",
+    "image": "images/doctors/3.jpg"
+  },
+  {
+    "name": "Dr. Neha Kapoor",
+    "degree": "MBBS, DGO, MD (Gynecology)",
+    "specialization": "Gynecologist",
+    "phone": "+91 9786543210",
+    "image": "images/doctors/121.webp"
+  },
+  {
+    "name": "Dr. Amitabh Sinha",
+    "degree": "MBBS, MD (Pediatrics)",
+    "specialization": "Pediatrician",
+    "phone": "+91 9012345678",
+    "image": "images/doctors/5.jpg"
+  },
+  {
+    "name": "Dr. Kavita Joshi",
+    "degree": "MBBS, MD (Psychiatry)",
+    "specialization": "Psychiatrist",
+    "phone": "+91 9765432109",
+    "image": "images/doctors/6.webp"
+  },
+  {
+    "name": "Dr. Arjun Nair",
+    "degree": "MBBS, MS (ENT)",
+    "specialization": "ENT Specialist",
+    "phone": "+91 9321456789",
+    "image": "images/doctors/7.jpg"
+  },
+  {
+    "name": "Dr. Sneha Patel",
+    "degree": "MBBS, MD (General Medicine)",
+    "specialization": "General Physician",
+    "phone": "+91 9456123789",
+    "image": "images/doctors/111.webp"
+  }
+]
